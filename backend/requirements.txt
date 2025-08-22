@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic
+requests
+numpy
+faiss-cpu
+sentence-transformers
+pypdf
+pymupdf
+transformers
+# torch is needed only for Transformers backend; Ollama path doesn’t need it
+# If you want Transformers backend, install torch (CPU) too:
+# torch
+ollama
